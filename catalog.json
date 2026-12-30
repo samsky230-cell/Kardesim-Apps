@@ -1,0 +1,20 @@
+{
+  "hava": {
+    "name": "Hava Durumu Kardeşim",
+    "package": "tr.kardesim.hava",
+    "signer": "ed6ef1d60d80c3aa595fb4850e595682b1fd0e3e2e81e267bf9cec39b91caf7d",
+    "summary": "Saatlik hava durumu, 15 günlük tahmin ve ana ekran widget’ları",
+    "description": "İl veya ilçe seçerek sıcaklık, yağış, rüzgâr ve hava kalitesini takip et. Son tahmini çevrimdışı görüntüle. İsteğe bağlı konum ve hava uyarılarını ayarlardan yönet. Tahminler Open-Meteo ve CAMS verilerine dayanır.",
+    "category": "Weather",
+    "releases": {"2": "1be2ce59f3c32d7c6618a03c1249671a0e1614a4da5797384af46f1e7cb017d2"}
+  },
+  "huzur": {
+    "name": "Huzur Zikirmatik",
+    "package": "org.huzur.zikir",
+    "signer": "ed6ef1d60d80c3aa595fb4850e595682b1fd0e3e2e81e267bf9cec39b91caf7d",
+    "summary": "Zikir sayacı, günlük geçmiş, namaz tesbihatı ve vakitler",
+    "description": "Kişisel zikir hedeflerini belirle, günlük geçmişini görüntüle ve namaz tesbihatını adım adım takip et. Sayaç, Esmâü’l-Hüsnâ ve dualar çevrimdışı çalışır. Vakitler için il ve ilçe seçebilir, kayıtlı imsakiyeyi internet olmadan açabilirsin.",
+    "category": "Religion",
+    "releases": {"3": "036ebcc787ecc9ad6d4fee3ee1df683291712b5d4ae2a66bedafbbc6d9349072"}
+  }
+}

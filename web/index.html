@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#142e36">
+<meta name="description" content="Kardeşim Apps imzalı Android uygulama deposu. Uygulamaları F-Droid üzerinden güncelle veya APK indir.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Kardeşim Apps — Android uygulamaları</title>
+<link rel="icon" href="logo.svg"><link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header><a class="brand" href="./"><img alt="" width="38" height="38" src="logo.svg">Kardeşim Apps</a>
+<nav><a href="#uygulamalar">Uygulamalar</a><a href="#depo">Depo</a></nav></header>
+<main>
+$notice
+<section class="hero" id="depo">
+<div class="intro">
+<span class="eyebrow">ANDROID &nbsp; / &nbsp; İMZALI DEPO</span>
+<h1>Uygulamalarını<br><em>güncel tut.</em></h1>
+<p>F-Droid’e bir kez ekle, yeni sürümleri oradan takip et. İstersen uygulamaları doğrudan APK olarak da indirebilirsin.</p>
+<div class="links"><a class="button" href="$add">F-Droid’e ekle ↗</a><a href="#uygulamalar">APK indir ↓</a></div>
+</div>
+<a class="qr" href="repo-qr.png"><img src="repo-qr.png" width="200" height="200" alt="Parmak izini içeren F-Droid depo QR kodu"><span>F-Droid ile tara</span></a>
+</section>
+<details class="trust" open>
+<summary>Depo adresi ve imza doğrulama</summary>
+<p>F-Droid’de Ayarlar → Depolar → + yolunu aç. QR kodu tara veya aşağıdaki adresi yapıştır. Eklemeden önce parmak izini karşılaştır.</p>
+<label for="url">DEPO ADRESİ</label>
+<textarea readonly id="url" rows="3" spellcheck="false">$url</textarea>
+<label>SERTİFİKA PARMAK İZİ · SHA-256</label><code>$fingerprint</code>
+</details>
+<section id="uygulamalar">
+<div class="heading"><h2>Uygulamalar</h2><span>$count uygulama</span></div>
+<div class="cards">$cards</div></section>
+<section class="guide"><h2>Güvenli kurulum</h2>
+<p>Doğrudan yükleme için APK dosyasını açıp Android’in kurulum adımlarını izle. Güncellemede imza uyuşmazlığı görürsen kurulumu durdur. Mevcut uygulamayı kaldırmak verilerini silebilir.</p>
+<p>İndirdiğin dosyanın SHA-256 değerini karttaki özetle karşılaştır. Bu depodaki ilk iki APK geliştirici test sertifikasıyla imzalandı.</p>
+<a href="SHA256SUMS">Dosya özetleri</a> · <a href="repo.der">Açık sertifika</a> · <a href="fdroid/repo/index-v2.json">F-Droid indeksi</a>
+</section>
+</main>
+<footer>Kardeşim Apps &nbsp; · &nbsp; Bağımsız Android deposu <a href="https://f-droid.org/tr/">F-Droid’i indir ↗</a></footer>
+</body></html>
